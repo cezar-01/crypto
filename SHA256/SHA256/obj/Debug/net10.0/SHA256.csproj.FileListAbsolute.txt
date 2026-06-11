@@ -1,0 +1,14 @@
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\bin\Debug\net10.0\SHA256.exe
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\bin\Debug\net10.0\SHA256.deps.json
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\bin\Debug\net10.0\SHA256.runtimeconfig.json
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\bin\Debug\net10.0\SHA256.dll
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\bin\Debug\net10.0\SHA256.pdb
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\obj\Debug\net10.0\SHA256.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\obj\Debug\net10.0\SHA256.AssemblyInfoInputs.cache
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\obj\Debug\net10.0\SHA256.AssemblyInfo.cs
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\obj\Debug\net10.0\SHA256.csproj.CoreCompileInputs.cache
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\obj\Debug\net10.0\SHA256.dll
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\obj\Debug\net10.0\refint\SHA256.dll
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\obj\Debug\net10.0\SHA256.pdb
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\obj\Debug\net10.0\SHA256.genruntimeconfig.cache
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\SHA256\SHA256\obj\Debug\net10.0\ref\SHA256.dll

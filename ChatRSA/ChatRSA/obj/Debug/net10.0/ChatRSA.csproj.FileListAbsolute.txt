@@ -1,0 +1,14 @@
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\bin\Debug\net10.0\ChatRSA.exe
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\bin\Debug\net10.0\ChatRSA.deps.json
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\bin\Debug\net10.0\ChatRSA.runtimeconfig.json
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\bin\Debug\net10.0\ChatRSA.dll
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\bin\Debug\net10.0\ChatRSA.pdb
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\obj\Debug\net10.0\ChatRSA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\obj\Debug\net10.0\ChatRSA.AssemblyInfoInputs.cache
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\obj\Debug\net10.0\ChatRSA.AssemblyInfo.cs
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\obj\Debug\net10.0\ChatRSA.csproj.CoreCompileInputs.cache
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\obj\Debug\net10.0\ChatRSA.dll
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\obj\Debug\net10.0\refint\ChatRSA.dll
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\obj\Debug\net10.0\ChatRSA.pdb
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\obj\Debug\net10.0\ChatRSA.genruntimeconfig.cache
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\ChatRSA\ChatRSA\obj\Debug\net10.0\ref\ChatRSA.dll

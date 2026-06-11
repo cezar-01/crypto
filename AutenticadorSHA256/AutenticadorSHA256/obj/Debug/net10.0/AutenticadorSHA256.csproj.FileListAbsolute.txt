@@ -1,0 +1,14 @@
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\bin\Debug\net10.0\AutenticadorSHA256.exe
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\bin\Debug\net10.0\AutenticadorSHA256.deps.json
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\bin\Debug\net10.0\AutenticadorSHA256.runtimeconfig.json
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\bin\Debug\net10.0\AutenticadorSHA256.dll
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\bin\Debug\net10.0\AutenticadorSHA256.pdb
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\obj\Debug\net10.0\AutenticadorSHA256.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\obj\Debug\net10.0\AutenticadorSHA256.AssemblyInfoInputs.cache
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\obj\Debug\net10.0\AutenticadorSHA256.AssemblyInfo.cs
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\obj\Debug\net10.0\AutenticadorSHA256.csproj.CoreCompileInputs.cache
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\obj\Debug\net10.0\AutenticadorSHA256.dll
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\obj\Debug\net10.0\refint\AutenticadorSHA256.dll
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\obj\Debug\net10.0\AutenticadorSHA256.pdb
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\obj\Debug\net10.0\AutenticadorSHA256.genruntimeconfig.cache
+C:\Users\cezar\OneDrive\Área de Trabalho\Projetos-Criptografia-CSharp\AutenticadorSHA256\AutenticadorSHA256\obj\Debug\net10.0\ref\AutenticadorSHA256.dll
